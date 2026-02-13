@@ -1,0 +1,7 @@
+---
+- name: Install Docker and Terraform
+  hosts: all
+  become: yes
+
+  roles:
+    - common
